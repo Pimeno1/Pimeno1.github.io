@@ -1,0 +1,281 @@
+
+/* TABLET: 768–1024  */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 32px;
+    }
+
+    .header {
+        padding: 20px 32px;
+    }
+
+    .menu {
+        margin-right: 0;
+    }
+
+    .hero {
+        padding: 0 32px;
+    }
+
+    /* Категории: 5 -> 3 колонки */
+    .categories-section {
+        padding: 100px 32px;
+    }
+
+    .categories-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        margin-bottom: 60px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Устройства: 3 -> 2 колонки */
+    .devices-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .st {
+        flex-direction: column;
+        margin-bottom: 100px;
+    }
+
+    /* FAQ: 2 -> 1 колонка, кнопка по центру */
+    .FAQ-button {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .FAQ-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Тарифы: в одну колонку по центру */
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 640px;
+    }
+
+    .pricing-card {
+        padding: 36px;
+    }
+
+    .price-toggle-wrapper {
+        align-self: center;
+    }
+
+    /* CTA-баннер: вертикально, по центру */
+    .cta-banner {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        height: auto;
+        margin: 0 32px;
+        padding: 60px 32px;
+        gap: 24px;
+    }
+
+    .cta-text h2 {
+        font-size: 36px;
+    }
+
+    /* Футер */
+    .footer-top {
+        justify-content: flex-start;
+        padding: 0 32px 60px;
+    }
+
+    .footer-bottom {
+        padding: 24px 32px 0;
+    }
+}
+
+/* MOBILE: до 767 */
+@media (max-width: 767px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    /* Шапка: в столбик, перестаёт перекрывать контент */
+    .header {
+        position: static;
+        height: auto;
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .menu {
+        padding: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 0 16px;
+        margin-top: 24px;
+    }
+
+    .watch {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Категории: 2 колонки */
+    .categories-section {
+        padding: 60px 16px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-text h2 {
+        font-size: 24px;
+    }
+
+    .header-text p,
+    .section-header p,
+    .section-header-price p {
+        font-size: 15px;
+    }
+
+    .section-header h2,
+    .section-header-price h2 {
+        font-size: 26px;
+    }
+
+    /* Устройства: 1 колонка */
+    .devices-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .device-card {
+        padding: 24px;
+    }
+
+    .section-header,
+    .section-header-price {
+        margin: 0 auto 40px;
+        text-align: center;
+    }
+
+    /* FAQ */
+    .faq-number {
+        width: 36px;
+        height: 36px;
+        font-size: 12px;
+    }
+
+    .faq-content p {
+        padding: 0 16px 24px 16px;
+    }
+
+    /* Тарифы: одна колонка, кнопки на всю ширину и по центру */
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .pricing-card {
+        padding: 32px 24px;
+    }
+
+    .plan-buttons {
+        flex-direction: column;
+    }
+
+    .plan-buttons .btn-priceone,
+    .plan-buttons .btn-pricetwo {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .plan-price {
+        font-size: 34px;
+    }
+
+    /* CTA-баннер */
+    .cta-banner {
+        margin: 0 16px;
+        padding: 60px 16px;
+    }
+
+    .cta-text h2 {
+        font-size: 30px;
+    }
+
+    .cta-text p {
+        font-size: 16px;
+    }
+
+    .cta-btn {
+        width: 100%;
+    }
+
+    /* Футер: колонки друг под другом */
+    .footer {
+        padding: 60px 0;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 32px;
+        padding: 0 16px 40px;
+    }
+
+    .footer-column a {
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px 16px 0;
+    }
+}
+
+/*  SMALL MOBILE: до 400 */
+@media (max-width: 400px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    .header,
+    .hero {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .categories-section {
+        padding: 50px 12px;
+    }
+
+    /* Категории в одну колонку */
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-banner {
+        margin: 0 12px;
+        padding: 50px 12px;
+    }
+
+    .cta-text h2 {
+        font-size: 26px;
+    }
+
+    .footer-top {
+        padding: 0 12px 40px;
+    }
+
+    .footer-bottom {
+        padding: 24px 12px 0;
+    }
+}
